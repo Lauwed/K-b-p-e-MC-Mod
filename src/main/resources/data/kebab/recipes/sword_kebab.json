@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "smb",
+    " o ",
+    " / "
+  ],
+  "key": {
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "o": {
+      "item": "minecraft:bread"
+    },
+    "s": {
+      "item": "minecraft:seagrass"
+    },
+    "m": {
+      "item": "minecraft:cooked_mutton"
+    },
+    "b": {
+      "item": "minecraft:beetroot"
+    }
+  },
+  "result": {
+    "item": "kebab:sword_kebab",
+    "count": 1
+  }
+}
